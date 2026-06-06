@@ -33,7 +33,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV "/Users/lokesh/Documents/Secure Login System using FastAPI/venv"
+set -gx VIRTUAL_ENV "/Users/lokesh/Documents/PROJECTS/Secure Login System using FastAPI/venv"
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/bin" $PATH

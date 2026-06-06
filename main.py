@@ -10,7 +10,15 @@ from auth import hash_password, verify_password, create_access_token
 
 models.Base.metadata.create_all(bind=engine)
 
+#app = FastAPI()
+from fastapi import FastAPI
+
 app = FastAPI()
+
+@app.get("/")
+def read_root():
+    return {"message": "Secure Login System API is running"}
+
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="login")
 
 @app.post("/register")
